@@ -1,0 +1,15 @@
+wfdb>=4.1
+numpy>=1.24
+scipy>=1.10
+pandas>=2.0
+neurokit2>=0.2.7
+PyWavelets>=1.4
+scikit-learn>=1.3
+xgboost>=2.0
+joblib>=1.3
+plotly>=5.18
+matplotlib>=3.7
+streamlit>=1.30
+
+# Optional (only for `python evaluate.py --shap`). Skip it if it gives you trouble.
+# shap>=0.44
